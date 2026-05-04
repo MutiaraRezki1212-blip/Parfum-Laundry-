@@ -1,0 +1,55 @@
+/*landing-page*/
+/* RESET */
+body {
+    font-family: helvetica;
+    margin: 0;
+}
+
+/* HEADER */
+header {
+    background-color: #ff69b4;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* NAV */
+header ul {
+    list-style: none;
+    padding: 0;
+}
+
+header ul li {
+    display: inline;
+    margin: 10px;
+}
+
+header ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+/* SECTION */
+section {
+    padding: 40px;
+    text-align: center;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+}
+
+/* PRODUK */
+.menu-item img {
+    width: 200px;
+    border-radius: 10px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #ff69b4;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
